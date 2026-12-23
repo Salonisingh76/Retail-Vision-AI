@@ -1,2 +1,2 @@
-# Retail-Vision-AI
+# Retail-Vision-AI project
 Author - Saloni Singh
